@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biểu mẫu Feedback Nha Khoa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+        }
+
+        .form-container {
+            background-color: #fff;
+            width: 450px;
+            padding: 30px;
+            border: 1px solid #333;
+        }
+
+        h1 {
+            color: #116a63;
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 25px;
+            line-height: 1.3;
+        }
+
+        label {
+            display: block;
+            color: #116a63;
+            font-weight: bold;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #a0a0a0;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        textarea {
+            height: 120px;
+            resize: none;
+        }
+
+        ::placeholder {
+            color: #aaa;
+        }
+
+        button {
+            width: 100%;
+            background-color: #12a19a;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #0e857f;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h1>Biểu Mẫu Feedback Phòng Khám Nha Khoa</h1>
+
+        <form action="#">
+            <label for="fullname">Họ và tên</label>
+            <input type="text" id="fullname" placeholder="Nhập họ tên" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="example@gmail.com" required>
+
+            <label for="service">Dịch vụ đã sử dụng</label>
+            <select id="service">
+                <option value="tong-quat">Khám răng tổng quát</option>
+                <option value="nieng-rang">Niềng răng</option>
+                <option value="tay-trang">Tẩy trắng răng</option>
+                <option value="tram-rang">Trám răng</option>
+            </select>
+
+            <label for="satisfaction">Mức độ hài lòng</label>
+            <select id="satisfaction">
+                <option value="rat-hai-long">Rất hài lòng</option>
+                <option value="hai-long">Hài lòng</option>
+                <option value="binh-thuong">Bình thường</option>
+                <option value="khong-hai-long">Không hài lòng</option>
+            </select>
+
+            <label for="feedback">Nội dung phản hồi</label>
+            <textarea id="feedback" placeholder="Hãy cho chúng tôi biết cảm nhận của bạn..."></textarea>
+
+            <button type="submit">Gửi feedback</button>
+        </form>
+    </div>
+
+</body>
+</html>
